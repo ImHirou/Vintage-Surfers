@@ -1,0 +1,593 @@
+{
+ "textureWidth": 16,
+ "textureHeight": 16,
+ "textures": {
+  "bricks": "game:block/stone/agedbrick/granite1",
+  "bricks2": "game:block/stone/agedbrick/granite2",
+  "cracked": "game:block/stone/crackedbrick/andesite1"
+ },
+ "elements": [
+  {
+   "name": "PillarL-0-0-0",
+   "from": [
+    3.2,
+    0.0,
+    -16.0
+   ],
+   "to": [
+    12.8,
+    12.8,
+    -9.6
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "west": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "north": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "south": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "down": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      6.4
+     ]
+    }
+   }
+  },
+  {
+   "name": "PillarL-0-1-0",
+   "from": [
+    3.2,
+    12.8,
+    -16.0
+   ],
+   "to": [
+    12.8,
+    25.6,
+    -9.6
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "west": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "north": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "south": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    }
+   }
+  },
+  {
+   "name": "PillarL-0-2-0",
+   "from": [
+    3.2,
+    25.6,
+    -16.0
+   ],
+   "to": [
+    12.8,
+    38.4,
+    -9.6
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "west": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "north": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "south": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "up": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      6.4
+     ]
+    }
+   }
+  },
+  {
+   "name": "PillarR-0-0-0",
+   "from": [
+    3.2,
+    0.0,
+    25.6
+   ],
+   "to": [
+    12.8,
+    12.8,
+    32.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "west": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "north": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "south": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "down": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      6.4
+     ]
+    }
+   }
+  },
+  {
+   "name": "PillarR-0-1-0",
+   "from": [
+    3.2,
+    12.8,
+    25.6
+   ],
+   "to": [
+    12.8,
+    25.6,
+    32.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "west": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "north": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "south": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    }
+   }
+  },
+  {
+   "name": "PillarR-0-2-0",
+   "from": [
+    3.2,
+    25.6,
+    25.6
+   ],
+   "to": [
+    12.8,
+    38.4,
+    32.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "west": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      6.4,
+      12.8
+     ]
+    },
+    "north": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "south": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      12.8
+     ]
+    },
+    "up": {
+     "texture": "#bricks",
+     "uv": [
+      0,
+      0,
+      9.6,
+      6.4
+     ]
+    }
+   }
+  },
+  {
+   "name": "Beam-0-0-0",
+   "from": [
+    3.2,
+    19.2,
+    -16.0
+   ],
+   "to": [
+    12.8,
+    38.4,
+    0.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "name": "Beam-1-0-0",
+   "from": [
+    3.2,
+    19.2,
+    0.0
+   ],
+   "to": [
+    12.8,
+    38.4,
+    16.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "name": "Beam-2-0-0",
+   "from": [
+    3.2,
+    19.2,
+    16.0
+   ],
+   "to": [
+    12.8,
+    38.4,
+    32.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#bricks2",
+     "uv": [
+      0,
+      0,
+      9.6,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "name": "Keystone",
+   "from": [
+    2.88,
+    38.4,
+    4.0
+   ],
+   "to": [
+    13.12,
+    44.0,
+    12.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#cracked",
+     "uv": [
+      0,
+      0,
+      8.0,
+      5.6
+     ]
+    },
+    "south": {
+     "texture": "#cracked",
+     "uv": [
+      0,
+      0,
+      10.24,
+      5.6
+     ]
+    },
+    "west": {
+     "texture": "#cracked",
+     "uv": [
+      0,
+      0,
+      8.0,
+      5.6
+     ]
+    },
+    "north": {
+     "texture": "#cracked",
+     "uv": [
+      0,
+      0,
+      10.24,
+      5.6
+     ]
+    },
+    "up": {
+     "texture": "#cracked",
+     "uv": [
+      0,
+      0,
+      10.24,
+      8.0
+     ]
+    },
+    "down": {
+     "texture": "#cracked",
+     "uv": [
+      0,
+      0,
+      10.24,
+      8.0
+     ]
+    }
+   }
+  }
+ ]
+}

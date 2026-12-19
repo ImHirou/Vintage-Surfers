@@ -1,0 +1,9 @@
+[
+	{
+		code: "underwear",
+		type: "texture",
+		variants: [
+			{ category: "vintagesurfers", code: "none", texture: "vintagesurfers:entity/humanoid/seraphskinparts/underwear/none" }
+		]
+	}
+]

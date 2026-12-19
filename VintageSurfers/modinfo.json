@@ -1,0 +1,16 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "vintagesurfers",
+    "name": "Vintage Surfers",
+    "authors": [ "SecretLovers" ],
+    "description": "An endless runner on an ancient road through an ordinary world: dodge ruins, collect rusty gears, glide over the rubble and outrun the shiver.",
+    "version": "0.1.0",
+    "side": "Universal",
+    "requiredOnClient": true,
+    "requiredOnServer": true,
+    "dependencies": {
+        "game": "1.23.0-pre.4",
+        "survival": "*"
+    }
+}

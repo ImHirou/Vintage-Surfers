@@ -1,0 +1,20 @@
+{
+	"skin": {
+		"default": 40,
+		"parts": {
+			"hairbase": 120, "hairextra": 90, "haircolor": 45, "mustache": 70, "beard": 100,
+			"eyecolor": 40, "facialexpression": 25, "baseskin": 60, "underwear": 15,
+			"voicetype": 35, "voicepitch": 20
+		},
+		"categoryMultiplier": { "standard": 1, "nadiyan": 1.5, "wilderness": 1.25, "rust": 2, "vintagesurfers": 1 }
+	},
+	"clothes": {
+		"default": 80,
+		"slots": {
+			"Head": 60, "Face": 45, "Neck": 50, "Shoulder": 90, "UpperBody": 100, "UpperBodyOver": 140,
+			"LowerBody": 100, "Foot": 80, "Hand": 50, "Waist": 45, "Arm": 55, "Emblem": 30
+		}
+	},
+	"upgrades": { "base": 150, "growth": 2.1 },
+	"temporalGear": 400
+}

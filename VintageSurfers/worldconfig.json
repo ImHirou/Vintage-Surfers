@@ -1,0 +1,43 @@
+{
+    "playstyles": [
+        {
+            "code": "vintagesurfers",
+            "playListCode": "survival",
+            "langCode": "vintagesurfers",
+            "listOrder": 8,
+            "worldType": "standard",
+            "worldConfig": {
+                "vintagesurfers": "true",
+                "gameMode": "survival",
+                "spawnRadius": "0",
+                "graceTimer": "0",
+                "worldClimate": "realistic",
+                "loreContent": "false",
+                "temporalStability": "false",
+                "temporalStorms": "off",
+                "temporalRifts": "off",
+                "creatureHostility": "off",
+                "allowFallingBlocks": "false",
+                "caveIns": "off",
+                "allowFireSpread": "false",
+                "lightningFires": "false",
+                "snowAccum": "false",
+                "deathPunishment": "keep",
+                "allowLandClaiming": "false",
+                "microblockChiseling": "off",
+                "playerHungerSpeed": "0.25",
+                "bodyTemperatureResistance": "20"
+            }
+        }
+    ],
+    "worldConfigAttributes": [
+        {
+            "category": "vintagesurfers",
+            "code": "vintagesurfers",
+            "dataType": "bool",
+            "default": "false",
+            "onlyDuringWorldCreate": true,
+            "onCustomizeScreen": false
+        }
+    ]
+}

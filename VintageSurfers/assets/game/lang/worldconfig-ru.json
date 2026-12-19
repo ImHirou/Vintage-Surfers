@@ -1,0 +1,7 @@
+{
+	"playstyle-vintagesurfers": "Vintage Surfers",
+	"playstyle-desc-vintagesurfers": "Бесконечный раннер. Мир генерируется как обычно, но от точки спавна на восток идёт древняя дорога в три полосы. Беги по ней, уворачивайся от руин, собирай ржавые шестерёнки и убегай от шивера. Без голода, холода, штормов и монстров. Одиночная игра.",
+	"worldattribute-vintagesurfers": "Режим Vintage Surfers",
+	"worldattribute-vintagesurfers-desc": "Прокладывает трассу и превращает мир в бесконечный раннер.",
+	"worldconfig-category-vintagesurfers": "Vintage Surfers"
+}

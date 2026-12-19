@@ -1,0 +1,7 @@
+{
+	"playstyle-vintagesurfers": "Vintage Surfers",
+	"playstyle-desc-vintagesurfers": "An endless runner. The world generates as usual, but an ancient three-lane road runs east from the spawn. Run it, dodge ruins, collect rusty gears and outrun the shiver. No hunger, cold, storms or monsters. Singleplayer.",
+	"worldattribute-vintagesurfers": "Vintage Surfers mode",
+	"worldattribute-vintagesurfers-desc": "Generates the running track and turns the world into the endless runner.",
+	"worldconfig-category-vintagesurfers": "Vintage Surfers"
+}

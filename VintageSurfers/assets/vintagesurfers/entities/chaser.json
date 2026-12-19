@@ -1,0 +1,30 @@
+{
+	code: "chaser",
+	class: "VintageSurfers.Chaser",
+	tags: ["inanimate"],
+	hitboxSize: { x: 1.2, y: 1 },
+	eyeHeight: 1.3,
+	client: {
+		renderer: "Shape",
+		pitchStep: false,
+		shape: { base: "game:entity/lore/shiver/surface" },
+		textures: {
+			"skin": { base: "game:entity/lore/shiver/surface1" }
+		},
+		behaviors: [
+			{ code: "interpolateposition" }
+		],
+		animations: [
+			{ code: "run", animation: "run", animationSpeed: 1.6, weight: 1, blendMode: "Average" },
+			{ code: "bite", animation: "bite", animationSpeed: 1.4, weight: 100, blendMode: "Average" },
+			{ code: "swipe", animation: "swipe", animationSpeed: 1.4, weight: 100, blendMode: "Average" },
+			{ code: "idle", animation: "idle", blendMode: "Average", triggeredBy: { defaultAnim: true } }
+		]
+	},
+	server: {
+		behaviors: []
+	},
+	sounds: {
+		idle: { path: "game:creature/shiver/idle*", range: 24, pitch: { avg: 1, var: 0.25 } }
+	}
+}

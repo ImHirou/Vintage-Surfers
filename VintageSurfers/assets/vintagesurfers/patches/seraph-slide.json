@@ -1,0 +1,109 @@
+[
+ {
+  "op": "add",
+  "path": "/animations/-",
+  "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+  "value": {
+   "name": "Vintage Surfers slide",
+   "code": "vsurfslide",
+   "quantityframes": 30,
+   "onActivityStopped": "EaseOut",
+   "onAnimationEnd": "Repeat",
+   "keyframes": [
+    {
+     "frame": 0,
+     "elements": {
+      "LowerTorso": {
+       "offsetX": 1.5,
+       "offsetY": -12.5,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 0,
+       "rotationZ": -25
+      },
+      "UpperTorso": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 0,
+       "rotationZ": -35
+      },
+      "Head": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 0,
+       "rotationZ": 25
+      },
+      "UpperArmR": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 50,
+       "rotationY": 0,
+       "rotationZ": 25
+      },
+      "LowerArmR": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 0,
+       "rotationZ": -15
+      },
+      "UpperArmL": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": -50,
+       "rotationY": 0,
+       "rotationZ": 25
+      },
+      "LowerArmL": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 0,
+       "rotationZ": -15
+      },
+      "UpperFootL": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 6,
+       "rotationZ": -78
+      },
+      "LowerFootL": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 0,
+       "rotationZ": 0
+      },
+      "UpperFootR": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": -6,
+       "rotationZ": -72
+      },
+      "LowerFootR": {
+       "offsetX": 0,
+       "offsetY": 0,
+       "offsetZ": 0,
+       "rotationX": 0,
+       "rotationY": 0,
+       "rotationZ": 18
+      }
+     }
+    }
+   ]
+  }
+ }
+]

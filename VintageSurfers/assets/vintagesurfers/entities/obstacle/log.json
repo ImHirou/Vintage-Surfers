@@ -1,0 +1,49 @@
+{
+ "code": "obstacle-log",
+ "class": "VintageSurfers.Obstacle",
+ "tags": [
+  "inanimate"
+ ],
+ "hitboxSize": {
+  "x": 2.8,
+  "y": 0.9
+ },
+ "attributes": {
+  "obstacleKind": "log",
+  "extent": 1.774
+ },
+ "behaviorConfigs": {
+  "vintagesurfers.trackcollider": {
+   "boxes": [
+    {
+     "x1": -1.4,
+     "y1": 0,
+     "z1": -0.45,
+     "x2": 1.4,
+     "y2": 0.9,
+     "z2": 0.45
+    }
+   ],
+   "ramps": []
+  }
+ },
+ "client": {
+  "renderer": "Shape",
+  "shape": {
+   "base": "vintagesurfers:entity/obstacle/log"
+  },
+  "behaviors": [
+   {
+    "code": "vintagesurfers.trackcollider"
+   }
+  ]
+ },
+ "server": {
+  "behaviors": [
+   {
+    "code": "vintagesurfers.trackcollider"
+   }
+  ]
+ },
+ "sounds": {}
+}

@@ -1,0 +1,65 @@
+{
+ "code": "obstacle-arch",
+ "class": "VintageSurfers.Obstacle",
+ "tags": [
+  "inanimate"
+ ],
+ "hitboxSize": {
+  "x": 3.0,
+  "y": 2.4
+ },
+ "attributes": {
+  "obstacleKind": "arch",
+  "extent": 2.896
+ },
+ "behaviorConfigs": {
+  "vintagesurfers.trackcollider": {
+   "boxes": [
+    {
+     "x1": -1.5,
+     "y1": 1.2,
+     "z1": -0.3,
+     "x2": 1.5,
+     "y2": 2.4,
+     "z2": 0.3
+    },
+    {
+     "x1": -1.5,
+     "y1": 0,
+     "z1": -0.3,
+     "x2": -1.1,
+     "y2": 1.2,
+     "z2": 0.3
+    },
+    {
+     "x1": 1.1,
+     "y1": 0,
+     "z1": -0.3,
+     "x2": 1.5,
+     "y2": 1.2,
+     "z2": 0.3
+    }
+   ],
+   "ramps": []
+  }
+ },
+ "client": {
+  "renderer": "Shape",
+  "shape": {
+   "base": "vintagesurfers:entity/obstacle/arch"
+  },
+  "behaviors": [
+   {
+    "code": "vintagesurfers.trackcollider"
+   }
+  ]
+ },
+ "server": {
+  "behaviors": [
+   {
+    "code": "vintagesurfers.trackcollider"
+   }
+  ]
+ },
+ "sounds": {}
+}

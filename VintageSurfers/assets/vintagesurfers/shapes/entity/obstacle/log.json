@@ -1,0 +1,184 @@
+{
+ "textureWidth": 16,
+ "textureHeight": 16,
+ "textures": {
+  "bark": "game:block/wood/bark/oak",
+  "debarked": "game:block/wood/debarked/oak"
+ },
+ "elements": [
+  {
+   "name": "Trunk",
+   "from": [
+    0.8,
+    0,
+    -14.4
+   ],
+   "to": [
+    15.2,
+    14.4,
+    30.4
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      16,
+      7.2
+     ]
+    },
+    "west": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      16,
+      7.2
+     ]
+    },
+    "up": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      7.2,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      7.2,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "name": "CutL",
+   "from": [
+    0.8,
+    0,
+    -14.4
+   ],
+   "to": [
+    15.2,
+    14.4,
+    -14.08
+   ],
+   "faces": {
+    "north": {
+     "texture": "#debarked",
+     "uv": [
+      0,
+      0,
+      14.4,
+      14.4
+     ]
+    }
+   }
+  },
+  {
+   "name": "CutR",
+   "from": [
+    0.8,
+    0,
+    30.08
+   ],
+   "to": [
+    15.2,
+    14.4,
+    30.4
+   ],
+   "faces": {
+    "south": {
+     "texture": "#debarked",
+     "uv": [
+      0,
+      0,
+      14.4,
+      14.4
+     ]
+    }
+   }
+  },
+  {
+   "name": "Branch",
+   "from": [
+    6.4,
+    9.6,
+    12.8
+   ],
+   "to": [
+    9.6,
+    19.2,
+    16.0
+   ],
+   "faces": {
+    "east": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      3.2,
+      9.6
+     ]
+    },
+    "south": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      3.2,
+      9.6
+     ]
+    },
+    "west": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      3.2,
+      9.6
+     ]
+    },
+    "north": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      3.2,
+      9.6
+     ]
+    },
+    "up": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      3.2,
+      3.2
+     ]
+    },
+    "down": {
+     "texture": "#bark",
+     "uv": [
+      0,
+      0,
+      3.2,
+      3.2
+     ]
+    }
+   },
+   "rotationOrigin": [
+    8,
+    9.6,
+    14.4
+   ],
+   "rotationX": 25
+  }
+ ]
+}
